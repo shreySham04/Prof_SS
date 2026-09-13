@@ -1,5 +1,19 @@
-# 💫 About Me:
-I am currently working on improving my skills to make them efficient enough to tackle real life world problems.<br>I'm looking to collaborate on mainly integrating AI for medical facilities to make them more efficient <br>I'm looking for help with my lung cancer prediction/detection project and cost structure on my another project<br>I'm currently learning various skills such as Cloud computing , Machine learning and Java programming <br>Ask me or tell me about technology and out of the box solution to some real life problem <br>Fun Fact about me is that I somehow have great interest in medical science as well as archeological science so I tend to make my project based on them
+#  About Me:
+Building intelligent systems for real-world problems.
+
+I'm a student passionate about the intersection of AI/ML, medical engineering, and emerging technology, with a focus on turning research ideas into practical solutions.
+
+Currently exploring Machine Learning, Deep Learning, Cloud Computing, Java, and AI-driven systems — especially applications that can improve healthcare, scientific research, and everyday decision-making.
+
+I'm particularly interested in AI for medicine, from disease detection and clinical decision support to making healthcare systems more efficient and accessible.
+
+I'm also fascinated by archaeological science, and I enjoy exploring how technologies like computer vision, ML, and data analysis can uncover patterns hidden in historical and scientific data.
+
+My goal: build technology that doesn't just demonstrate what's possible, but solves problems that actually matter.
+
+Always experimenting with unconventional ideas, research-driven projects, and out-of-the-box solutions to real-world challenges.
+
+AI × Medicine × Science × Engineering
 
 
 # 💻 Tech Stack:
